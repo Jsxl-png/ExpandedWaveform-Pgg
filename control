@@ -1,0 +1,10 @@
+Package: com.pgg.expandedwaveform
+Name: 展开右侧音波替换
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: Experimental expanded Dynamic Island right waveform media replacement. Native host required; device compatibility unverified.
+Maintainer: pgg
+Author: pgg
+Section: Tweaks
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Icon: https://raw.githubusercontent.com/Jsxl-png/ExpandedWaveform-Pgg/main/artwork/store-icon.png
